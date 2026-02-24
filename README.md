@@ -22,23 +22,28 @@ $$\sigma_p^2 = w^T \Sigma w$$
 However, there are some constraints present: 
 
 1.$\sum w = 1$
+
 2.Short selling is not allowed ($w_i \ge 0$)
+
 3.Concentration limit ($w_i \le 20\%$) to ensure diversification
 
 The goal is to minimize portfolio variance while keeping returns steady. Variance minimization was chosen over Sharpe Ratio maximization as Variance minimization needs only a covariance matrix while Sharpe maximization needs returns and therefore is more noisy. Factor scores already rank by expected return so optimization is used for risk reduction among the top 6 ranked stocks. 
 
-4. Performance Metrics
+4. Performance Metrics (Portfolio vs S&P 500)
 
-Metric,Factor Portfolio,S&P 500 Benchmark
-Sharpe Ratio,1.79,0.65
-Max Drawdown,-6.63%,-24.77%
-Cumulative Return,24.02%,153.15%
+Sharpe Ratio: 1.79 vs 0.65
 
-The strategy significantly outperformed the benchmark in terms of the Sharpe Ratio. While the total return was lower than the S&P 500, the max drawdown was significantly smaller, show a low-volatility portfolio for risk-averse investors. 
+Max Drawdown: -6.63% vs -24.77%
+
+Cumulative Return: 24.02% vs 153.15%
+
+The strategy significantly outperformed the benchmark in terms of the Sharpe Ratio. While the total return was lower than the S&P 500, the max drawdown was significantly smaller, showing that this strategy can be extremely useful for risk-averse investors who prefer risk minimization instead of maximizing returns. 
 
 Future Improvments:
 
 Transaction Costs - Could incorporate slippage to simulate a real trading environment
+
+Maybe change goal to maximizing return in the future. 
 
 How to Run
 
